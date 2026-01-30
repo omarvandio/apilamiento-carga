@@ -1,0 +1,89 @@
+/* Estilos de cubos individuales - Vista 2D */
+
+.cube {
+  padding: 6px 5px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(102, 126, 234, 0.3);
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.cube-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+}
+
+.cube-id {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  line-height: 1;
+}
+
+.cube-level {
+  font-size: 0.55rem;
+  opacity: 0.9;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.cube:hover {
+  transform: scale(1.12);
+  box-shadow: 0 4px 10px rgba(102, 126, 234, 0.5);
+}
+
+.cube-physical {
+  opacity: 1;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 3px 8px rgba(102, 126, 234, 0.4);
+}
+
+.cube-logical {
+  opacity: 0.6;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: 1.5px dashed rgba(255, 255, 255, 0.6);
+  box-shadow: 0 1px 4px rgba(102, 126, 234, 0.15);
+}
+
+.cube:active {
+  transform: scale(0.96);
+}
+
+/* Pequeño efecto de profundidad */
+.cube::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.2), transparent);
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+@media (max-width: 480px) {
+  .cube {
+    padding: 5px 4px;
+    font-size: 0.8rem;
+  }
+
+  .cube-id {
+    font-size: 0.7rem;
+  }
+
+  .cube-level {
+    font-size: 0.5rem;
+  }
+}

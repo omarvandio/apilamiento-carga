@@ -1,0 +1,69 @@
+/* Estilos del indicador de estado */
+
+.status-indicator {
+  background: white;
+  border-radius: 8px;
+  padding: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.status-indicator h3 {
+  margin: 0 0 12px 0;
+  color: #333;
+  border-bottom: 1.5px solid #667eea;
+  padding-bottom: 8px;
+  font-size: 1rem;
+}
+
+.status-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.status-item:last-of-type {
+  border-bottom: none;
+}
+
+.status-label {
+  color: #666;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-value {
+  background: #667eea;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 16px;
+  font-weight: 600;
+  min-width: 32px;
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.status-value.command-count {
+  background: #764ba2;
+}
+
+.status-message {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.status-message p {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-item:nth-child(2) ~ .status-message p {
+  color: #667eea;
+  background: #f0f0ff;
+  padding: 8px;
+  border-radius: 4px;
+}

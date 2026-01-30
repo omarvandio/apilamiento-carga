@@ -1,0 +1,282 @@
+/* Estilos del Selector de Cubos */
+
+.cube-selector {
+  background: white;
+  border-radius: 8px;
+  padding: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cube-selector h3 {
+  margin: 0 0 12px 0;
+  color: #333;
+  font-size: 1rem;
+  text-align: center;
+  border-bottom: 1.5px solid #667eea;
+  padding-bottom: 8px;
+}
+
+/* Información de Grilla */
+
+.grid-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+  padding: 8px;
+  background: #f0f0ff;
+  border-radius: 5px;
+  border: 1px solid #667eea;
+}
+
+.grid-info span {
+  font-size: 0.75rem;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.capacity-info {
+  color: #764ba2;
+}
+
+.selector-section {
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.selector-section:last-of-type {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.selector-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+/* Lista de Cubos */
+
+.cube-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+  gap: 4px;
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 6px;
+  background: #fafafa;
+  border-radius: 4px;
+  border: 1px solid #f0f0f0;
+  margin-bottom: 8px;
+}
+
+.cube-button {
+  padding: 6px 4px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  color: #333;
+}
+
+.cube-button:hover {
+  border-color: #667eea;
+  background: #f9f9ff;
+}
+
+.cube-button.selected {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-color: #667eea;
+}
+
+.cube-button-id {
+  display: block;
+  line-height: 1.2;
+}
+
+/* Tablero Mini (Destino) */
+
+.destination-info {
+  font-size: 0.75rem;
+  color: #667eea;
+  margin-bottom: 8px;
+  padding: 6px;
+  background: #f0f0ff;
+  border-radius: 4px;
+}
+
+.destination-info.placement-info {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.15) 0%, rgba(118, 75, 162, 0.15) 100%);
+  color: #667eea;
+  border: 1px solid #667eea;
+  font-weight: 600;
+  padding: 8px;
+}
+
+.destination-info.empty-info {
+  color: #999;
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+}
+
+.cube-selector-board {
+  display: none;
+}
+
+.mini-board-row {
+  display: table-row;
+}
+
+/* Tablero Mini (Destino) */
+
+.board-table-wrapper.mini {
+  overflow-x: auto;
+  display: flex;
+  justify-content: center;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.board-table.mini {
+  border-collapse: collapse;
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.mini-board-cell {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #e0e0e0;
+  text-align: center;
+  vertical-align: middle;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: white;
+  padding: 0;
+  position: relative;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.mini-board-cell:hover {
+  border-color: #667eea;
+  background: #f9f9ff;
+  box-shadow: inset 0 0 8px rgba(102, 126, 234, 0.15);
+}
+
+.mini-board-cell--selected {
+  background: linear-gradient(135deg, #48d597 0%, #38a169 100%);
+  color: white;
+  border-color: #48d597;
+}
+
+.mini-cell-indicator {
+  display: none;
+}
+
+.mini-height-badge {
+  display: none;
+}
+
+/* Estadísticas */
+
+.stats-section {
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #f0f0f0;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  font-size: 0.75rem;
+}
+
+.stat-label {
+  color: #666;
+  font-weight: 600;
+}
+
+.stat-value {
+  background: #667eea;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-weight: 700;
+  min-width: 30px;
+  text-align: center;
+}
+
+.stat-value.available {
+  background: #48d597;
+}
+
+/* Posición Seleccionada */
+
+.selected-position {
+  margin-top: 10px;
+  padding: 8px;
+  background: #f0fdf4;
+  border: 1.5px solid #16a34a;
+  border-radius: 4px;
+  color: #16a34a;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.empty-message {
+  color: #999;
+  font-size: 0.75rem;
+  text-align: center;
+  padding: 12px 0;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .cube-list {
+    grid-template-columns: repeat(auto-fill, minmax(45px, 1fr));
+  }
+
+  .board-table-wrapper.mini {
+    max-width: 300px;
+  }
+
+  .mini-board-cell {
+    width: 40px;
+    height: 40px;
+  }
+
+  .board-table.mini {
+    border: 1px solid #ddd;
+  }
+}
+
+@media (max-width: 480px) {
+  .cube-list {
+    grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+  }
+
+  .board-table-wrapper.mini {
+    max-width: 240px;
+  }
+
+  .mini-board-cell {
+    width: 35px;
+    height: 35px;
+  }
+}

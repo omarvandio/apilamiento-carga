@@ -1,0 +1,120 @@
+/* Estilos para el tablero de salidas */
+
+.output-board {
+  background: linear-gradient(135deg, #b6fcb6 0%, #21c47b 100%); /* Verde claro a verde Excel */
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  height: fit-content;
+  min-height: 300px;
+}
+
+.output-board h3 {
+  color: white;
+  margin: 0 0 15px 0;
+  font-size: 1.3rem;
+  text-align: center;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.output-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 50px);
+  gap: 6px;
+  min-height: 200px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 10px;
+  backdrop-filter: blur(10px);
+  justify-content: center;
+}
+
+.output-cube {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(145deg, #ff6b9d 0%, #c44569 100%);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  cursor: default;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  font-size: 0.7rem;
+}
+
+.output-cube.logical {
+  opacity: 0.5;
+  border: 2px dashed rgba(255, 255, 255, 0.6);
+  background: linear-gradient(145deg, rgba(255, 107, 157, 0.5) 0%, rgba(196, 69, 105, 0.5) 100%);
+}
+
+.output-cube.physical {
+  opacity: 1;
+  animation: fadeInScale 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.output-cube.removable {
+  cursor: pointer;
+}
+
+.output-cube.removable:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.5);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.output-cube span {
+  font-size: 0.75rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-weight: 700;
+}
+
+.empty-message {
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  font-style: italic;
+  padding: 40px 20px;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.output-info {
+  text-align: center;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.output-info small {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .output-grid {
+    grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
+    gap: 8px;
+  }
+  
+  .output-cube span {
+    font-size: 0.8rem;
+  }
+}
